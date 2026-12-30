@@ -1,0 +1,46 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Project directory</title><link rel="stylesheet" href="style.css"></head>
+<body><main><header>Muhammad Hammad Ali</header><h1>Project directory</h1><section>
+<label>Find a project<input type="search" placeholder="Try wigs, Arabic, or checkout"></label>
+<p aria-live="polite"></p><nav><a href="https://github.com/Hammad7900/wig-storefronts">Hairplug · Wig storefronts</a>
+<a href="https://github.com/Hammad7900/wig-storefronts">FrostyStylez · Wig storefronts</a>
+<a href="https://github.com/Hammad7900/wig-storefronts">Velvety Hair · Wig storefronts</a>
+<a href="https://github.com/Hammad7900/wig-storefronts">CurlyGrily · Wig storefronts</a>
+<a href="https://github.com/Hammad7900/wig-storefronts">Wigs · Currency lab · Wig storefronts</a>
+<a href="https://github.com/Hammad7900/shopfront-studies">Baroque · Fashion concept · Storefront studies</a>
+<a href="https://github.com/Hammad7900/shopfront-studies">Bilalzone · Fashion store · Storefront studies</a>
+<a href="https://github.com/Hammad7900/shopfront-studies">Ateeq Herbal · Catalogue · Storefront studies</a>
+<a href="https://github.com/Hammad7900/shopfront-studies">Trail Pack · Storefront studies</a>
+<a href="https://github.com/Hammad7900/shopfront-studies">React shop study · Storefront studies</a>
+<a href="https://github.com/Hammad7900/arabic-playground-store">ألعاب الحدائق · Arabic playground catalogue</a>
+<a href="https://github.com/Hammad7900/estimate-to-invoice">Estimator Hub · Estimate to invoice</a>
+<a href="https://github.com/Hammad7900/estimate-to-invoice">Contractor dashboard · Estimate to invoice</a>
+<a href="https://github.com/Hammad7900/network-planning-labs">IPv4 subnet calculator · IPv4 planning labs</a>
+<a href="https://github.com/Hammad7900/network-planning-labs">VLSM subnet planner · IPv4 planning labs</a>
+<a href="https://github.com/Hammad7900/network-planning-labs">LAN capacity · IPv4 planning labs</a>
+<a href="https://github.com/Hammad7900/checkout-debugging-labs">Product variations · Checkout debugging labs</a>
+<a href="https://github.com/Hammad7900/checkout-debugging-labs">Checkout rounding · Checkout debugging labs</a>
+<a href="https://github.com/Hammad7900/checkout-debugging-labs">Durak · Seat conflict test · Checkout debugging labs</a>
+<a href="https://github.com/Hammad7900/cpp-inventory-dispatch">Dispatch queue · C++ inventory and dispatch</a>
+<a href="https://github.com/Hammad7900/cpp-inventory-dispatch">Inventory validator · C++ inventory and dispatch</a>
+<a href="https://github.com/Hammad7900/document-chatbot-lab">Offline FAQ bot · Document chatbot lab</a>
+<a href="https://github.com/Hammad7900/document-chatbot-lab">Document Q&A · Document chatbot lab</a>
+<a href="https://github.com/Hammad7900/hammadtech-web-tools">Find a tool · HammadTech web tools</a>
+<a href="https://github.com/Hammad7900/hammadtech-web-tools">Elastic portfolio mesh · HammadTech web tools</a>
+<a href="https://github.com/Hammad7900/hammadtech-web-tools">Atelier · Studio journal · HammadTech web tools</a>
+<a href="https://github.com/Hammad7900/desk-and-site-tools">Hammad Desk · Call status · Desk and site tools</a>
+<a href="https://github.com/Hammad7900/desk-and-site-tools">SiteLens · Outline review · Desk and site tools</a>
+<a href="https://github.com/Hammad7900/desk-and-site-tools">Token offsets · Aspect text features</a></nav>
+<a href="index.html">Back to tools</a></section></main>
+<script>
+const field=document.querySelector('input')
+field.oninput=()=>{
+ let count=0
+ for(const item of document.querySelectorAll('nav a')){
+  const match=field.value.toLowerCase().trim().split(/\s+/).every(s=>item.textContent.toLowerCase().includes(s))
+  item.style.display=match?'block':'none'
+  if(match)count++
+ }
+ document.querySelector('p').textContent=count+' examples · Select a title to open its GitHub repository.'
+}
+field.oninput()
+</script></body></html>
